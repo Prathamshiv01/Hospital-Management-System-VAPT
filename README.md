@@ -54,9 +54,12 @@ The assessment covered areas including:
 
 ## Project Documentation
 
-- **Final VAPT Report:** `Report/Final_VAPT_Report.pdf`
-- **Findings Tracker:** `Findings/HMS_Findings_Tracker.xlsx`
-- **Evidence:** See the `Evidence/` directory.
+- [Final VAPT Report (PDF)](./HMS_VAPT_Final_Report_Final_01.pdf)
+- [HMS Vulnerability Findings Tracker (Excel)](./HMS_issue_tracker.xlsx)
+
+The report provides the assessment overview, documented vulnerabilities, supporting observations, and remediation recommendations.
+
+The Excel tracker provides a structured record of the identified security findings.
 
 ## Key Learning Outcomes
 
