@@ -54,9 +54,18 @@ The assessment covered areas including:
 
 ## Project Documentation
 
-- [Project Overview](01_Project_Documentation/Project_Overview.md)
-- [Final VAPT Report (PDF)](04_Final_Report/HMS_VAPT_Final_Report_01.pdf)
-- [HMS Vulnerability Findings Tracker](02_Findings/HMS_Findings_Tracker.xlsx)
+The following documents provide details of the assessment, identified vulnerabilities, supporting evidence, and risk assessment.
+
+| Document | Description |
+|---|---|
+| [Project Overview](01_Project_Documentation/Project_Overview.md) | Project background, application details and objectives |
+| [Scope and Methodology](01_Project_Documentation/Scope_and_Methodology.md) | Assessment scope, testing boundaries and methodology |
+| [Findings Summary](02_Findings/Findings_Summary.md) | Summary of identified security vulnerabilities |
+| [HMS Findings Tracker](02_Findings/HMS_Findings_Tracker.xlsx) | Excel tracker containing vulnerability details and recommendations |
+| [Proof of Concept (PoC)](03_Evidence/HMS_PoC.pdf) | Documented proof of concept and supporting screenshots |
+| [Screenshots](03_Evidence/Screenshots/) | Supporting evidence collected during security testing |
+| [Final VAPT Report](04_Final_Report/HMS_VAPT_Final_Report_Final_01.pdf) | Detailed web application penetration testing report |
+| [Risk Assessment and Remediation Plan](05_Risk_and_Remediation/Risk_Assessment.md) | Risk evaluation and recommended remediation measures |
 
 The report provides the assessment overview, documented vulnerabilities, supporting observations, and remediation recommendations.
 
