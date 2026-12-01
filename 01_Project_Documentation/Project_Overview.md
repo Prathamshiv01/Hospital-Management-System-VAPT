@@ -21,7 +21,6 @@ The objective was to assess common web application security weaknesses, examine 
 
 - Patient
 - Doctor
-- Receptionist
 - Administrator
 
 ## Assessment Approach
